@@ -1,4 +1,3 @@
-raise RuntimeError("boom-test: intentional break for BotKeep startup test")
 import json
 import os
 import time
